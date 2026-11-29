@@ -121,8 +121,8 @@ The support libraries (Stress, Infrastructure, and Web) have no leitmotif: their
 | DnDGen (Random Generator) | Rogante Marendor | The incantation for the whole organization |
 | [RollGen](https://github.com/DnDGen/DnDGen.RollGen) | Grollen | German: a rumble, or roll, of thunder |
 | [TreasureGen](https://github.com/DnDGen/DnDGen.TreasureGen) | Argenteus Re | Latin: silver in substance |
-| [CharacterGen](https://github.com/DnDGen/DnDGen.CharacterGen) | Erchant Grace | A name or a title |
 | [CreatureGen](https://github.com/DnDGen/DnDGen.CreatureGen) | Centaur Rege | Latin: a centaur, by the king |
+| [CharacterGen](https://github.com/DnDGen/DnDGen.CharacterGen) | Erchant Grace | A name or a title |
 | [EncounterGen](https://github.com/DnDGen/DnDGen.EncounterGen) | Enge Nocturne | A narrow pass at night: an ambush |
 | [DungeonGen](https://github.com/DnDGen/DnDGen.DungeonGen) | Ongen Gunde | Old High German *gund*: battle |
 
@@ -136,8 +136,8 @@ These genres are proposals until each song is written; a written song's row link
 | [Stress](https://github.com/DnDGen/DnDGen.Stress) | Forge folk metal: [listen](https://suno.com/s/TLKVK477Efrel4u8) · [lyrics and notes](https://github.com/DnDGen/DnDGen.Stress/blob/main/docs/theme-song/README.md) | The forge, proving steel by striking it over and over |
 | [RollGen](https://github.com/DnDGen/DnDGen.RollGen) | Tavern gambling and drinking song: [listen](https://suno.com/s/RvnVPcPR4ZTGIEt7) · [lyrics and notes](https://github.com/DnDGen/DnDGen.RollGen/blob/main/docs/theme-song/README.md) | The tavern |
 | [Infrastructure](https://github.com/DnDGen/DnDGen.Infrastructure) | Gregorian chant: [listen](https://suno.com/s/xemh9NeqXMYfCxrq) · [lyrics and notes](https://github.com/DnDGen/DnDGen.Infrastructure/blob/main/docs/theme-song/README.md) | The scripture everything is built on |
-| [TreasureGen](https://github.com/DnDGen/DnDGen.TreasureGen) | Pirate shanty | The treasure hunt |
-| [CreatureGen](https://github.com/DnDGen/DnDGen.CreatureGen) | Dark Nordic folk | The bestiary |
+| [TreasureGen](https://github.com/DnDGen/DnDGen.TreasureGen) | Pirate shanty: [listen](https://suno.com/s/1srFPYgfd6VuVpzh) · [lyrics and notes](https://github.com/DnDGen/DnDGen.TreasureGen/blob/main/docs/theme-song/README.md) | The treasure hunt |
+| [CreatureGen](https://github.com/DnDGen/DnDGen.CreatureGen) | Dark Nordic folk: [listen](https://suno.com/s/idhKDWtBG8g26Ar3) · [lyrics and notes](https://github.com/DnDGen/DnDGen.CreatureGen/blob/main/docs/theme-song/README.md) | The bestiary |
 | [CharacterGen](https://github.com/DnDGen/DnDGen.CharacterGen) | Troubadour ballad | One hero's story |
 | [EncounterGen](https://github.com/DnDGen/DnDGen.EncounterGen) | Epic battle theme | Combat |
 | [DungeonGen](https://github.com/DnDGen/DnDGen.DungeonGen) | Dungeon synth | The dungeon crawl |
