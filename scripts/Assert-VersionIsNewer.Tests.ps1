@@ -159,6 +159,37 @@ Describe 'Assert-VersionIsNewer' {
         }
     }
 
+    Context 'As a workflow run checking a change, when a release is tagged with something other than a version number' {
+        It 'Should compare against the highest version, ignoring <Tag>' -TestCases @(
+            @{ Tag = 'v0.2-beta' }
+            @{ Tag = '0.2-beta' }
+            @{ Tag = 'v7.0.0-rc.1' }
+            @{ Tag = 'beta' }
+            @{ Tag = 'v7' }
+        ) {
+            { & $Script -Version '7.0.0' -ReleasedVersions @($Tag, 'v6.0.5') } | Should -Not -Throw
+
+            $failure = { & $Script -Version '6.0.5' -ReleasedVersions @($Tag, 'v6.0.5') } | Should -Throw -PassThru
+            $failure.Exception.Message | Should -Be 'Version 6.0.5 must be greater than the highest released version, 6.0.5.'
+        }
+
+        It 'Should say which tag it ignored' {
+            Mock Write-Host {}
+
+            & $Script -Version '7.0.0' -ReleasedVersions @('v0.2-beta', 'v6.0.5')
+
+            Should -Invoke Write-Host -Times 1 -Exactly -ParameterFilter { $Object -eq 'Release v0.2-beta is not tagged with a version number, so it is not compared.' }
+        }
+
+        It 'Should pass any version when no release is tagged with a version number' {
+            Mock Write-Host {}
+
+            { & $Script -Version '0.1.0' -ReleasedVersions @('v0.2-beta', 'beta') } | Should -Not -Throw
+
+            Should -Invoke Write-Host -Times 1 -Exactly -ParameterFilter { $Object -eq 'Version 0.1.0 is the first release.' }
+        }
+    }
+
     Context 'As a workflow run checking the first change of a new repository, with no releases' {
         It 'Should pass any version' {
             { & $Script -Version '1.0.0' -ReleasedVersions @() } | Should -Not -Throw

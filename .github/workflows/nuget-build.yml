@@ -63,7 +63,8 @@ jobs:
           $released = @(gh release list --limit 1000 --json tagName --jq '.[].tagName')
           if ($LASTEXITCODE -ne 0) { throw 'Could not list the releases.' }
           & "$env:TOOLING/scripts/Assert-VersionIsNewer.ps1" -Version $version -ReleasedVersions $released
-          $latest = $released | Sort-Object { [version]($_ -replace '^v', '') } -Descending | Select-Object -First 1
+          # Skips the tags that aren't version numbers, such as v0.2-beta, as the script does.
+          $latest = $released | Where-Object { [version]::TryParse(($_ -replace '^v', ''), [ref]$null) } | Sort-Object { [version]($_ -replace '^v', '') } -Descending | Select-Object -First 1
           "version=$version" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
           "latest=$latest" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
 
