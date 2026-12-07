@@ -10,7 +10,15 @@ param(
 $ErrorActionPreference = 'Stop'
 
 $candidate = [version]$Version
-$released = @($ReleasedVersions | ForEach-Object { [version]($_ -replace '^v', '') })
+$released = @(foreach ($tag in $ReleasedVersions) {
+    $parsed = $null
+    if ([version]::TryParse(($tag -replace '^v', ''), [ref]$parsed)) {
+        $parsed
+    }
+    else {
+        Write-Host "Release $tag is not tagged with a version number, so it is not compared."
+    }
+})
 
 if ($released.Count -eq 0) {
     Write-Host "Version $candidate is the first release."
