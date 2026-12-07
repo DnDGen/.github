@@ -6,7 +6,7 @@ from two short files of its own.
 
 | Shared piece | What it does |
 |---|---|
-| [nuget-build.yml](../.github/workflows/nuget-build.yml) | A reusable workflow. Checks the csproj `<Version>` is greater than every release, builds the library, runs its tests with coverage, checks coverage is no lower than the latest release's, and uploads the package and the coverage report |
+| [nuget-build.yml](../.github/workflows/nuget-build.yml) | A reusable workflow. Checks the csproj `<Version>` is greater than every release tagged with a version number (it skips tags such as `v0.2-beta`), builds the library, runs its tests with coverage, checks coverage is no lower than the latest release's, and uploads the package and the coverage report |
 | [nuget-publish](../actions/nuget-publish/action.yml) | A composite action. Pushes the package to nuget.org, logging in with Trusted Publishing |
 | [nuget-release.yml](../.github/workflows/nuget-release.yml) | A reusable workflow. Tags the commit and creates the GitHub release, with the package and coverage report attached |
 
