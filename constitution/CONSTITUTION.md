@@ -45,13 +45,30 @@ behaviour. A suggestion with no fix is ignored.
 
 **I.3 Code reads like well-written prose.** Names and structure carry the meaning, so a reader can
 follow the code without comments. Design follows SOLID, with each concern kept in its own place.
-Comments are added only by a human, or when a human asks for one, and only to record what the code
-cannot say:
 
-- **I.3.a `//INFO:`** why a choice was made, typically so a later change doesn't undo it and break
-  things.
-- **I.3.b `//HACK:`** an acknowledged poor solution.
-- **I.3.c `//BUG:`** an acknowledged known defect.
+- **I.3.a No nested calls: one step per line.** A method call is never another call's argument:
+  `Foo(Bar(x))` becomes `var bar = Bar(x);` on its own line, then `Foo(bar)`. A method call is
+  never hidden inside a LINQ lambda either: loop, call the method in the loop, and return early.
+  Simple LINQ over values is fine, and so are fluent test DSLs.
+  - *Example:* EncounterGen's `CreatureTypeFilter` replaced
+    `creatureTypes.Any(t => collectionSelector.SelectFrom(...).Contains(creature))` with a
+    `foreach` over `creatureTypes` that selects each type's creatures on its own line and returns
+    `true` on the first match.
+  - *Example:* `creatures.Where(c => c.Quantity > 1)`, NUnit's
+    `Assert.That(actual, Is.EqualTo(expected))`, and Moq's `mock.Setup(m => m.Get(key))` are fine
+    as they are.
+- **I.3.b A method leaves its inputs unchanged**, unless changing them is its purpose. Mutation is
+  fixed at its source, not cloned around, and a test confirms the input is unchanged.
+  - *Example:* EncounterGen's encounter selector set the caller's `TimeOfDay` to night underground,
+    and a caller cloned the specifications to protect itself. The selector now works out the time
+    of day as a local value, the clone is gone, and the night tests assert the specifications are
+    unchanged.
+- **I.3.c Comments** are added only by a human, or when a human asks for one, and only to record
+  what the code cannot say:
+  - **I.3.c.i `//INFO:`** why a choice was made, typically so a later change doesn't undo it and
+    break things.
+  - **I.3.c.ii `//HACK:`** an acknowledged poor solution.
+  - **I.3.c.iii `//BUG:`** an acknowledged known defect.
 
 ### II. Tests Are the Spec
 
@@ -122,7 +139,7 @@ behaviour.
 - **III.1.b** Replacing outdated patterns and practices with the codebase's agreed ones, including
   IDE suggestions that pass I.2.
 - **III.1.c** Correcting stale comments and documentation, or removing them once they're no longer
-  true. New comments still follow I.3.
+  true. New comments still follow I.3.c.
 
 **III.2 Improve where you are, in its own commit.** Improvements are made in the code already being
 changed, each in its own commit. An improvement made in one place, especially a new pattern, does
@@ -196,4 +213,4 @@ This constitution supersedes other practices in every DnDGen repository.
   repository's additions, citing them by label. A deviation MUST be justified in the pull request,
   or the change is not merged.
 
-**Version**: 1.0.0 | **Ratified**: 2026-10-27 | **Last Amended**: 2026-10-27
+**Version**: 1.1.0 | **Ratified**: 2026-10-27 | **Last Amended**: 2026-12-08
