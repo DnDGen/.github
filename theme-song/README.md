@@ -139,7 +139,7 @@ These genres are proposals until each song is written; a written song's row link
 | [TreasureGen](https://github.com/DnDGen/DnDGen.TreasureGen) | Pirate shanty: [listen](https://suno.com/s/1srFPYgfd6VuVpzh) · [lyrics and notes](https://github.com/DnDGen/DnDGen.TreasureGen/blob/main/docs/theme-song/README.md) | The treasure hunt |
 | [CreatureGen](https://github.com/DnDGen/DnDGen.CreatureGen) | Dark Nordic folk: [listen](https://suno.com/s/idhKDWtBG8g26Ar3) · [lyrics and notes](https://github.com/DnDGen/DnDGen.CreatureGen/blob/main/docs/theme-song/README.md) | The bestiary |
 | [CharacterGen](https://github.com/DnDGen/DnDGen.CharacterGen) | Troubadour ballad: [listen](https://suno.com/s/O6DdI9XM2aseiaaO) · [lyrics and notes](https://github.com/DnDGen/DnDGen.CharacterGen/blob/main/docs/theme-song/README.md) | One hero's story |
-| [EncounterGen](https://github.com/DnDGen/DnDGen.EncounterGen) | Epic battle theme | Combat |
+| [EncounterGen](https://github.com/DnDGen/DnDGen.EncounterGen) | Crossroads blues: [listen](https://suno.com/s/6bLd9WlrRIXuNcHG) · [lyrics and notes](https://github.com/DnDGen/DnDGen.EncounterGen/blob/main/docs/theme-song/README.md) | The chance encounter: not always a fight |
 | [DungeonGen](https://github.com/DnDGen/DnDGen.DungeonGen) | Dungeon synth | The dungeon crawl |
 | [Web](https://github.com/DnDGen/DnDGen.Web) | Cabaret opening number: [listen](https://suno.com/s/ragoh4wenmvNWsgv) · [lyrics and notes](https://github.com/DnDGen/DnDGen.Web/blob/main/docs/theme-song/README.md) | Announcing it all to the public |
 
