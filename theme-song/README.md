@@ -123,7 +123,7 @@ The support libraries (Stress, Infrastructure, and Web) have no leitmotif: their
 | [TreasureGen](https://github.com/DnDGen/DnDGen.TreasureGen) | Argenteus Re | Latin: silver in substance |
 | [CreatureGen](https://github.com/DnDGen/DnDGen.CreatureGen) | Centaur Rege | Latin: a centaur, by the king |
 | [CharacterGen](https://github.com/DnDGen/DnDGen.CharacterGen) | Erchant Grace | A name or a title |
-| [EncounterGen](https://github.com/DnDGen/DnDGen.EncounterGen) | Enge Nocturne | A narrow pass at night |
+| [EncounterGen](https://github.com/DnDGen/DnDGen.EncounterGen) | Enge Nocturne | A narrow pass at night: an ambush |
 | [DungeonGen](https://github.com/DnDGen/DnDGen.DungeonGen) | Ongen Gunde | Old High German *gund*: battle |
 
 ## Soundtrack Plan
