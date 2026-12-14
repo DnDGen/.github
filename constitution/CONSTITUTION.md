@@ -80,7 +80,25 @@ fail for the expected reason, then change the code until they pass.
 - **II.1.a** Each case is a sentence from the consumer's side: "if I do X, I expect Y, and I'll
   confirm that with Z."
 - **II.1.b** The list of cases is written as if the implementation had never been seen, and cases
-  are named as consumer outcomes, in the consumer's vocabulary.
+  are named as consumer outcomes, in the consumer's vocabulary. A test's name is the first thing
+  its failure shows (II.3), so it has a shape:
+  - **II.1.b.i A unit test class is `<Class>Tests`, and a test is
+    `<Method>_<Context>_<Outcome>`.** The context is the situation the consumer starts from, and
+    the outcome is what they observe, each in prose with no implementation words. A constructor
+    is `Constructor` and a property is its own name. A `[TestCase]` test is named for the one
+    rule all its cases share, and its cases differ only in data.
+    - *Examples:* `AreaTests.From_SelectionWithType_ReturnsAreaWithType` in DungeonGen, and
+      `Map_FromString_ReturnsSelection` in CharacterGen's selection tests.
+  - **II.1.b.ii A test with no method under test names its subject in the method's place.** An
+    IoC test is `<Service>_Resolves_<Outcome>`, such as `AreaPercentileSelector_Resolves_AsNewInstance`.
+    A table test that overrides a member its base class dictates, such as `TableIsComplete`, keeps
+    that name; any other table test is `<Table or Row>_<Context>_<Outcome>`. Integration and
+    stress tests name the public method they call, as unit tests do.
+  - **II.1.b.iii Existing names change only when their file is next changed (III.2), in their
+    own commit.** A rename is never a change of its own, and a reviewer does not ask for one in
+    code the change doesn't touch.
+    - *Example:* DungeonGen's `AreaTests.AreaInitialized` stays until `AreaTests` is next edited
+      for another reason.
 - **II.1.c** Every capability and option has its own case, even when two cases run the same lines
   of code.
 
@@ -213,4 +231,4 @@ This constitution supersedes other practices in every DnDGen repository.
   repository's additions, citing them by label. A deviation MUST be justified in the pull request,
   or the change is not merged.
 
-**Version**: 1.1.0 | **Ratified**: 2026-10-27 | **Last Amended**: 2026-12-08
+**Version**: 1.2.0 | **Ratified**: 2026-10-27 | **Last Amended**: 2026-12-14
