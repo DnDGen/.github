@@ -95,10 +95,13 @@ fail for the expected reason, then change the code until they pass.
     its context is the key it is looked up by.** An IoC test is `<Service>_Resolves_<Outcome>`,
     such as `AreaPercentileSelector_Resolves_AsNewInstance`. A table test is
     `<Table>_<Key>_<Outcome>`, where the key is a percentile roll, a collection name, or a generic
-    `Name` when the test is a `[TestCase]` over every key. Integration and stress tests name the
-    public method they call, as unit tests do.
+    `Name` when the test is a `[TestCase]` over every key. A test of the whole table, such as that
+    it is complete, uses the plural of the key. A test across two tables uses the second table as
+    the key: `<Table>_<OtherTable>_<Outcome>`. Integration and stress tests name the public method
+    they call, as unit tests do.
     - *Examples:* `DungeonAreaFromDoor_Percentile_ReturnsArea`,
-      `ClassNameGroups_All_ContainsAllClassNames`, and `ClassNameGroups_Name_ContainsEntries`.
+      `ClassNameGroups_Names_AreComplete`, `ClassNameGroups_All_ContainsAllClassNames`, and
+      `ClassNameGroups_Name_ContainsEntries`.
   - **II.1.b.iii Existing names change only when their file is next changed (III.2), in their
     own commit.** A rename is never a change of its own, and a reviewer does not ask for one in
     code the change doesn't touch.
