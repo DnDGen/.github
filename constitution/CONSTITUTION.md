@@ -85,15 +85,20 @@ fail for the expected reason, then change the code until they pass.
   - **II.1.b.i A unit test class is `<Class>Tests`, and a test is
     `<Method>_<Context>_<Outcome>`.** The context is the situation the consumer starts from, and
     the outcome is what they observe, each in prose with no implementation words. A constructor
-    is `Constructor` and a property is its own name. A `[TestCase]` test is named for the one
-    rule all its cases share, and its cases differ only in data.
+    is `Constructor` and a property is its own name. The context names the logical group the
+    input belongs to, never the input's values, so a threshold that moves doesn't rename the test:
+    `PartyLevelOfSixOrLess` becomes `LowLevelParty`. A `[TestCase]` test is named for the one rule
+    all its cases share, and its cases differ only in data.
     - *Examples:* `AreaTests.From_SelectionWithType_ReturnsAreaWithType` in DungeonGen, and
       `Map_FromString_ReturnsSelection` in CharacterGen's selection tests.
-  - **II.1.b.ii A test with no method under test names its subject in the method's place.** An
-    IoC test is `<Service>_Resolves_<Outcome>`, such as `AreaPercentileSelector_Resolves_AsNewInstance`.
-    A table test that overrides a member its base class dictates, such as `TableIsComplete`, keeps
-    that name; any other table test is `<Table or Row>_<Context>_<Outcome>`. Integration and
-    stress tests name the public method they call, as unit tests do.
+  - **II.1.b.ii A test with no method under test names its subject in the method's place, and
+    its context is the key it is looked up by.** An IoC test is `<Service>_Resolves_<Outcome>`,
+    such as `AreaPercentileSelector_Resolves_AsNewInstance`. A table test is
+    `<Table>_<Key>_<Outcome>`, where the key is a percentile roll, a collection name, or a generic
+    `Name` when the test is a `[TestCase]` over every key. Integration and stress tests name the
+    public method they call, as unit tests do.
+    - *Examples:* `DungeonAreaFromDoor_Percentile_ReturnsArea`,
+      `ClassNameGroups_All_ContainsAllClassNames`, and `ClassNameGroups_Name_ContainsEntries`.
   - **II.1.b.iii Existing names change only when their file is next changed (III.2), in their
     own commit.** A rename is never a change of its own, and a reviewer does not ask for one in
     code the change doesn't touch.
