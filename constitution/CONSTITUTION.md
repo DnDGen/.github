@@ -81,7 +81,8 @@ fail for the expected reason, then change the code until they pass.
   confirm that with Z."
 - **II.1.b** The list of cases is written as if the implementation had never been seen, and cases
   are named as consumer outcomes, in the consumer's vocabulary. A test's name is the first thing
-  its failure shows (II.3), so it has a shape:
+  its failure shows (II.3), so it has a shape. The shape is for .NET tests; other languages, such as
+  the Angular specs in DnDGen.Web, follow the convention in their repository's constitution:
   - **II.1.b.i A unit test class is `<Class>Tests`, and a test is
     `<Method>_<Context>_<Outcome>`.** The context is the situation the consumer starts from, and
     the outcome is what they observe, each in prose with no implementation words. A constructor
