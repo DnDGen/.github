@@ -96,8 +96,8 @@ fail for the expected reason, then change the code until they pass.
     such as `AreaPercentileSelector_Resolves_AsNewInstance`. A table test is
     `<Table>_<Key>_<Outcome>`, where the key is a percentile roll, a collection name, or a generic
     `Name` when the test is a `[TestCase]` over every key. A test of the whole table, such as that
-    it is complete, uses the plural of the key. A test across two tables uses the second table as
-    the key: `<Table>_<OtherTable>_<Outcome>`. Integration and stress tests name the public method
+    it is complete, uses the plural of the key. A test across two tables, or a table and a set of constants,
+    uses the second as the key: `<Table>_<Other>_<Outcome>`. Integration and stress tests name the public method
     they call, as unit tests do.
     - *Examples:* `DungeonAreaFromDoor_Percentile_ReturnsArea`,
       `ClassNameGroups_Names_AreComplete`, `ClassNameGroups_All_ContainsAllClassNames`, and
