@@ -88,7 +88,8 @@ fail for the expected reason, then change the code until they pass.
     is `Constructor` and a property is its own name. The context names the logical group the
     input belongs to, never the input's values, so a threshold that moves doesn't rename the test:
     `PartyLevelOfSixOrLess` becomes `LowLevelParty`. A `[TestCase]` test is named for the one rule
-    all its cases share, and its cases differ only in data.
+    all its cases share, and its cases differ only in data. A test of a known defect keeps its
+    `BUG_` prefix: `BUG_<Method>_<Context>_<Outcome>`.
     - *Examples:* `AreaTests.From_SelectionWithType_ReturnsAreaWithType` in DungeonGen, and
       `Map_FromString_ReturnsSelection` in CharacterGen's selection tests.
   - **II.1.b.ii A test with no method under test names its subject in the method's place, and
@@ -97,8 +98,10 @@ fail for the expected reason, then change the code until they pass.
     `<Table>_<Key>_<Outcome>`, where the key is a percentile roll, a collection name, or a generic
     `Name` when the test is a `[TestCase]` over every key. A test of the whole table, such as that
     it is complete, uses the plural of the key. A test across two tables, or a table and a set of
-    constants, uses the second as the key: `<Table>_<Other>_<Outcome>`. Integration and stress
-    tests name the public method they call, as unit tests do.
+    constants, uses the second as the key: `<Table>_<Other>_<Outcome>`. Integration, stress, and
+    API tests name the public method or endpoint action they call, as unit tests do, with the
+    context before the outcome: `Run_MissingExpression_ReturnsBadRequest`, not
+    `Run_ReturnsBadRequest_WhenExpressionMissing`.
     - *Examples:* `DungeonAreaFromDoor_Percentile_ReturnsArea`,
       `ClassNameGroups_Names_AreComplete`, `ClassNameGroups_All_ContainsAllClassNames`, and
       `ClassNameGroups_Name_ContainsEntries`.
