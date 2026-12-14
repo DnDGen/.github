@@ -90,7 +90,11 @@ fail for the expected reason, then change the code until they pass.
     input belongs to, never the input's values, so a threshold that moves doesn't rename the test:
     `PartyLevelOfSixOrLess` becomes `LowLevelParty`. A `[TestCase]` test is named for the one rule
     all its cases share, and its cases differ only in data. A test of a known defect keeps its
-    `BUG_` prefix: `BUG_<Method>_<Context>_<Outcome>`.
+    `BUG_` prefix: `BUG_<Method>_<Context>_<Outcome>`. A class too large for one file may be split
+    by method into `<Class><Method>Tests`, sharing a `<Class>TestsBase`; test names stay
+    `<Method>_<Context>_<Outcome>`, so a test keeps its name wherever it lives.
+    - *Example:* CreatureGen's `LycanthropeApplicatorApplyToTests`, `...ApplyToAsyncTests`, and
+      `...IsCompatibleTests` share `LycanthropeApplicatorTestsBase`.
     - *Examples:* `AreaTests.From_SelectionWithType_ReturnsAreaWithType` in DungeonGen, and
       `Map_FromString_ReturnsSelection` in CharacterGen's selection tests.
   - **II.1.b.ii A test with no method under test names its subject in the method's place, and
