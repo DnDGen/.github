@@ -102,6 +102,8 @@ fail for the expected reason, then change the code until they pass.
     - *Examples:* `DungeonAreaFromDoor_Percentile_ReturnsArea`,
       `ClassNameGroups_Names_AreComplete`, `ClassNameGroups_All_ContainsAllClassNames`, and
       `ClassNameGroups_Name_ContainsEntries`.
+    - *Example:* CreatureGen's `CreatureGroup_Template_ResultsInChallengeRating` already checks one
+      table (creature groups) against another (templates) in this shape.
   - **II.1.b.iii Existing names change only when their file is next changed (III.2), in their
     own commit.** A rename is never a change of its own, and a reviewer does not ask for one in
     code the change doesn't touch.
