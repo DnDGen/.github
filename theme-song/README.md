@@ -46,25 +46,31 @@ Rogante Marendor -DnDGen Main Theme-
 ## Style
 
 ```
-Epic video game boss battle theme, orchestral with a driving minor-key string ostinato, thundering taiko and drums, deep brass braams, pipe organ and bells. The refrain is a massive choir singing the names in rhythmic unison, powerful and full-voiced, in Latin and Middle High German, the same every time. Between refrains a solo female voice sings the English verses, clear and commanding above the orchestra, every word crisp. Verse one is driving and defiant. Verse two drops to a slow, hushed vow, the solo voice alone over soft strings and a low pulse, solemn and vast. Verse three surges back to full-throttle energy, and the final refrain lifts into a triumphant major key with full orchestra and choir at maximum power. Opens with an ominous low drone and a lone horn stating the leitmotif, and ends with the horn and a hushed choir fading into distant thunder. Big, wide, hard-hitting soundtrack mix.
+Epic video game boss battle theme, orchestral with a driving minor-key string ostinato, thundering taiko and drums, deep brass braams, pipe organ and bells. The refrain is slow and broad: a massive choir sings each name long and sustained over a half-time feel, in Latin and Middle High German, with Rogante Marendor on a wide arching melody, the same every time. Between refrains a solo female voice sings the English verses, clear and commanding above the orchestra, every word crisp. Verse one is driving and defiant. Verse two drops to a slow, hushed vow, the solo voice alone over soft strings and a low pulse, solemn and vast. Verse three surges back to full-throttle energy, and the final refrain lifts into a triumphant major key with full orchestra and choir at maximum power. Opens with an ominous low drone and a lone horn stating the leitmotif, and ends with the horn and a hushed choir fading into distant thunder. Big, wide, hard-hitting soundtrack mix.
 ```
 
 ## Lyrics
 
 ```
-[Intro - ominous low drone, a lone horn states the leitmotif, the choir hushed]
+[Intro - ominous low drone, a lone horn states the leitmotif slowly, the choir hushed]
 Rogante Marendor
 — Rogante Marendor
 
-[Chorus - the whole choir sings each pair of names in rhythmic unison, powerful and full-voiced, and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
-Prüevunge, Grollen
+[Chorus - slow and broad, the whole choir sings each name long and sustained over a half-time feel, and answers together on a wide arching melody, no solo voice, the orchestra hits on the downbeats]
+Prüevunge
+Grollen
 — Rogante Marendor
-Der grunt, Argenteus Re
+Der grunt
+Argenteus Re
 — Rogante Marendor
-Centaur Rege, Erchant Grace
+Centaur Rege
+Erchant Grace
 — Rogante Marendor
-Enge Nocturne, Ongen Gunde, Spinnenweppe
-— Rogante Marendor, Rogante Marendor
+Enge Nocturne
+Ongen Gunde
+Spinnenweppe
+— Rogante Marendor
+— Rogante Marendor
 
 [Interlude - the orchestra settles into the driving ostinato, drums and low brass, brief and instrumental]
 
@@ -76,15 +82,21 @@ A song to sing, and the rules we swear,
 The shared workflows that build and ship,
 Copied by every library, so none will slip.
 
-[Chorus - the whole choir sings each pair of names in rhythmic unison, powerful and full-voiced, and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
-Prüevunge, Grollen
+[Chorus - slow and broad, the whole choir sings each name long and sustained over a half-time feel, and answers together on a wide arching melody, no solo voice, the orchestra hits on the downbeats]
+Prüevunge
+Grollen
 — Rogante Marendor
-Der grunt, Argenteus Re
+Der grunt
+Argenteus Re
 — Rogante Marendor
-Centaur Rege, Erchant Grace
+Centaur Rege
+Erchant Grace
 — Rogante Marendor
-Enge Nocturne, Ongen Gunde, Spinnenweppe
-— Rogante Marendor, Rogante Marendor
+Enge Nocturne
+Ongen Gunde
+Spinnenweppe
+— Rogante Marendor
+— Rogante Marendor
 
 [Breakdown - the orchestra falls away to a low pulse and soft strings, brief and instrumental]
 
@@ -96,39 +108,50 @@ Change the code until they pass, so the spec will prevail.
 Leave it better than you found it, clean up as you go.
 This trio guides us as the repos all evolve and grow.
 
-[Chorus - the whole choir sings each pair of names in rhythmic unison, powerful and full-voiced, and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
-Prüevunge, Grollen
+[Chorus - slow and broad, the whole choir sings each name long and sustained over a half-time feel, and answers together on a wide arching melody, no solo voice, the orchestra hits on the downbeats]
+Prüevunge
+Grollen
 — Rogante Marendor
-Der grunt, Argenteus Re
+Der grunt
+Argenteus Re
 — Rogante Marendor
-Centaur Rege, Erchant Grace
+Centaur Rege
+Erchant Grace
 — Rogante Marendor
-Enge Nocturne, Ongen Gunde, Spinnenweppe
-— Rogante Marendor, Rogante Marendor
+Enge Nocturne
+Ongen Gunde
+Spinnenweppe
+— Rogante Marendor
+— Rogante Marendor
 
 [Build - the strings surge back to the driving rhythm, thundering taiko and drums, brass braams, brief and instrumental]
 
 [Verse 3 - full-throttle and triumphant, a solo female voice sings, clear and commanding above the full orchestra, the choir is silent]
 This one covers what sits above them all,
 While every repository answers its own call:
-Random generators for D&D edition three
+Random generators for D&D edition three,
 From dice and treasure up to dungeons, you can see.
 Try them on the website, or use them in your code,
 With over a hundred thousand tests to bear the load.
 
-[Final Chorus - key change into a triumphant major key, full orchestra and choir at maximum power, pipe organ and bells, the whole choir sings each pair of names in rhythmic unison and answers together, no solo voice]
-Prüevunge, Grollen
+[Final Chorus - slow and broad, key change into a triumphant major key, full orchestra and choir at maximum power, pipe organ and bells, the whole choir sings each name long and sustained and answers together on a wide arching melody, no solo voice]
+Prüevunge
+Grollen
 — Rogante Marendor
-Der grunt, Argenteus Re
+Der grunt
+Argenteus Re
 — Rogante Marendor
-Centaur Rege, Erchant Grace
+Centaur Rege
+Erchant Grace
 — Rogante Marendor
-Enge Nocturne, Ongen Gunde, Spinnenweppe
-— Rogante Marendor, Rogante Marendor
+Enge Nocturne
+Ongen Gunde
+Spinnenweppe
+— Rogante Marendor
+— Rogante Marendor
 ROGANTE MARENDOR!
 
 [Outro - the lone horn returns to the leitmotif, the choir hushed, fading into the rumble of distant thunder]
-[End]
 ```
 
 The roll call is the choir's, and is the same every time. Its words:
@@ -148,11 +171,15 @@ The generators' leitmotifs are in the [Leitmotifs](#leitmotifs) table. The Middl
 |---|---|
 | Rogante Marendor | `theme-song/README.md`: "Rogante Marendor"<br>`profile/README.md`: "Random generators" (the anagram of RANDOM GENERATOR) |
 | — Rogante Marendor | `theme-song/README.md`: "Rogante Marendor" |
-| Prüevunge, Grollen | `profile/README.md`: "Stress-tests random generators" (Prüevunge is Middle High German for tests)<br>`theme-song/README.md`: "Grollen" |
-| Der grunt, Argenteus Re | `profile/README.md`: "Core objects shared by the generators" (Der grunt is the ground they share)<br>`theme-song/README.md`: "Argenteus Re" |
-| Centaur Rege, Erchant Grace | `theme-song/README.md`: "Centaur Rege", "Erchant Grace" |
-| Enge Nocturne, Ongen Gunde, Spinnenweppe | `theme-song/README.md`: "Enge Nocturne", "Ongen Gunde"<br>`profile/README.md`: "The APIs and website" (Spinnenweppe is Middle High German for spider web) |
-| — Rogante Marendor, Rogante Marendor | `theme-song/README.md`: "Rogante Marendor" |
+| Prüevunge | `profile/README.md`: "Stress-tests random generators" (Prüevunge is Middle High German for tests) |
+| Grollen | `theme-song/README.md`: "Grollen" |
+| Der grunt | `profile/README.md`: "Core objects shared by the generators" (Der grunt is the ground they share) |
+| Argenteus Re | `theme-song/README.md`: "Argenteus Re" |
+| Centaur Rege | `theme-song/README.md`: "Centaur Rege" |
+| Erchant Grace | `theme-song/README.md`: "Erchant Grace" |
+| Enge Nocturne | `theme-song/README.md`: "Enge Nocturne" |
+| Ongen Gunde | `theme-song/README.md`: "Ongen Gunde" |
+| Spinnenweppe | `profile/README.md`: "The APIs and website" (Spinnenweppe is Middle High German for spider web) |
 | This one covers what sits above them all, | `README.md`: "this one covers what sits above them all" |
 | While every repository answers its own call: | `README.md`: "Each repository's own README covers that repository" |
 | A front door, and a crest to wear, | `README.md`: "The organisation's page", "The DnDGen avatar" |
@@ -165,7 +192,7 @@ The generators' leitmotifs are in the [Leitmotifs](#leitmotifs) table. The Middl
 | Change the code until they pass, so the spec will prevail. | `constitution/CONSTITUTION.md`: "then change the code until they pass" |
 | Leave it better than you found it, clean up as you go. | `constitution/CONSTITUTION.md`: "Leave It Better Than You Found It" |
 | This trio guides us as the repos all evolve and grow. | `constitution/CONSTITUTION.md`: "Rule of three, at every level"<br>`constitution/CONSTITUTION.md`: "This constitution supersedes other practices in every DnDGen repository" |
-| Random generators for D&D edition three | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
+| Random generators for D&D edition three, | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
 | From dice and treasure up to dungeons, you can see. | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons" |
 | Try them on the website, or use them in your code, | `profile/README.md`: "you can try them all at", "a C# library you can use in your own code" |
 | With over a hundred thousand tests to bear the load. | `profile/README.md`: "over 100,000 tests" |
@@ -173,7 +200,7 @@ The generators' leitmotifs are in the [Leitmotifs](#leitmotifs) table. The Middl
 
 ## Suno Notes
 
-This version of the song has not been through Suno yet. It is a restructure of the first take, and the first attempt covers that take with the new Style and Lyrics, which is the one time the Style changes. If the cover keeps fighting the new shape, generate fresh instead: a draft that Samples the first take's "Rogante Marendor" snippet, with Variety all the way down.
+The first takes of this version (a cover of the first take, with the new Style and Lyrics) ran 4:47 and 4:43 for about 3,460 characters of lyrics, interludes included. The verses came out well. The refrains were rushed, as if Suno were fitting the syllables in as fast as it could, and *Rogante Marendor* lost the slow, arching melody it had in the first take. If the cover keeps fighting the new shape, generate fresh instead: a draft that Samples the first take's "Rogante Marendor" snippet, with Variety all the way down.
 
 Why the restructure:
 
@@ -181,6 +208,7 @@ Why the restructure:
 - **The form is ours, not the genre's.** Boss themes such as *Liberi Fatali* and *One-Winged Angel* lean on an ostinato and a choir, and they are built to loop. A refrain between three verses, with the second darker and the third a return, borrows that, but neither song sings English verses, and nothing says a boss theme must be shaped this way.
 - **The roll call is the refrain.** It is word for word the same every time, in the Soundtrack Plan's order: the generators' leitmotifs, with a Middle High German word for each support library.
 - **Every word in a tag steers.** The refrain's tags say the choir "sings", not "shouts", so Suno stays on a singing chorus. Verse 2 is a solemn vow, not a lament, because a lament would sound like mourning the constitution; it keeps the contrast, with slow, hushed delivery.
+- **Refrains rushed: slow them in the tags, the Style, and the line breaks.** The first refrain tags asked for "rhythmic unison" over "driving strings" and taiko, and put two or three names on a line, so Suno packed the syllables into the ostinato's tempo. The next attempt asks for "slow and broad", each name "long and sustained" over a "half-time feel", with a "wide arching melody", in the tags and in the Style, and puts each name on its own line. The answer, *Rogante Marendor*, is its own line each time, and the last refrain line sings it twice. If that is not enough, the fallbacks are hyphenating the syllables, and stretching vowels in the spelling.
 - **Every refrain is followed by a short instrumental passage.** After the opening refrain the orchestra settles into the ostinato, before verse 2 a breakdown gives the hush room, before verse 3 a build brings the energy back, and after the final refrain the outro takes over. They are marked brief, because Suno decides how long they last. If the song nears the 8:00 cap, drop the first interlude.
 
 Lessons from the first take, still true for the next one:
