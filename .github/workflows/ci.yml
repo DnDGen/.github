@@ -28,11 +28,11 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Test the shared scripts
+      - name: Test the shared scripts and the main theme record
         run: |
           Import-Module Pester -MinimumVersion 5.0
           $configuration = New-PesterConfiguration
-          $configuration.Run.Path = 'scripts'
+          $configuration.Run.Path = @('scripts', 'theme-song')
           $configuration.Run.Exit = $true
           $configuration.Output.Verbosity = 'Detailed'
           Invoke-Pester -Configuration $configuration
