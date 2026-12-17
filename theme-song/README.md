@@ -111,8 +111,8 @@ Enge Nocturne, Ongen Gunde, Spinnenweppe
 [Verse 3 - full-throttle and triumphant, a solo female voice sings, clear and commanding above the full orchestra, the choir is silent]
 This one covers what sits above them all,
 While every repository answers its own call:
-Random generators for D&D three-point-five,
-From dice and treasure to dungeons, all live,
+Random generators for D&D edition three
+From dice and treasure to dungeons, rapidly.
 Try them on the website, or use them in your code,
 With over a hundred thousand tests to bear the load.
 
@@ -165,8 +165,8 @@ The generators' leitmotifs are in the [Leitmotifs](#leitmotifs) table. The Middl
 | Change the code until they pass, so the spec will prevail. | `constitution/CONSTITUTION.md`: "then change the code until they pass" |
 | Leave it better than you found it, clean up as you go. | `constitution/CONSTITUTION.md`: "Leave It Better Than You Found It" |
 | This trio guides us as the repos all evolve and grow. | `constitution/CONSTITUTION.md`: "Rule of three, at every level"<br>`constitution/CONSTITUTION.md`: "This constitution supersedes other practices in every DnDGen repository" |
-| Random generators for D&D three-point-five, | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
-| From dice and treasure to dungeons, all live, | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons" |
+| Random generators for D&D edition three | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
+| From dice and treasure to dungeons, rapidly. | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons"<br>Not from the source files: "rapidly" is flavor (the DnDGen.Web About page says generating takes seconds, not hours) |
 | Try them on the website, or use them in your code, | `profile/README.md`: "you can try them all at", "a C# library you can use in your own code" |
 | With over a hundred thousand tests to bear the load. | `profile/README.md`: "over 100,000 tests" |
 | ROGANTE MARENDOR! | `theme-song/README.md`: "Rogante Marendor" |
