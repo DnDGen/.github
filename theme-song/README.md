@@ -46,7 +46,7 @@ Rogante Marendor -DnDGen Main Theme-
 ## Style
 
 ```
-Epic video game boss battle theme, orchestral with a driving minor-key string ostinato, thundering taiko and drums, deep brass braams, pipe organ and bells. The refrain is slow and broad: a massive choir sings each name long and sustained over a half-time feel, in Latin and Middle High German, with Rogante Marendor on a wide arching melody, the same every time. Between refrains a solo female voice sings the English verses, clear and commanding above the orchestra, every word crisp. Verse one is driving and defiant. Verse two drops to a slow, hushed vow, the solo voice alone over soft strings and a low pulse, solemn and vast. Verse three surges back to full-throttle energy, and the final refrain lifts into a triumphant major key with full orchestra and choir at maximum power. Opens with an ominous low drone and a lone horn stating the leitmotif, and ends with the horn and a hushed choir fading into distant thunder. Big, wide, hard-hitting soundtrack mix.
+Epic video game boss battle theme, orchestral, with thundering taiko and drums, deep brass braams, pipe organ and bells. The refrain is slow and broad: a massive choir sings each name long and sustained over a half-time feel, in Latin and Middle High German, with Rogante Marendor on a wide arching melody, the same slow half-time refrain every time it returns. Between refrains a solo female voice sings the English verses, clear and commanding above the orchestra, every word crisp. Verse one is driving and defiant over a minor-key string ostinato. Verse two drops to a slow, hushed vow, the solo voice alone over soft strings and a low pulse, solemn and vast. Verse three surges back to full-throttle energy, and the final refrain lifts into a triumphant major key with full orchestra and choir at maximum power. Opens with an ominous low drone and a lone horn stating the leitmotif, and ends with the horn and a hushed choir fading into distant thunder. Big, wide, hard-hitting soundtrack mix.
 ```
 
 ## Lyrics
@@ -56,7 +56,7 @@ Epic video game boss battle theme, orchestral with a driving minor-key string os
 Rogante Marendor
 — Rogante Marendor
 
-[Chorus - slow and broad, the whole choir sings each name long and sustained over a half-time feel, and answers together on a wide arching melody, no solo voice, the orchestra hits on the downbeats]
+[Refrain - slow and broad, the whole choir sings each name long and sustained over a half-time feel, and answers together on a wide arching melody, no solo voice, the orchestra hits on the downbeats]
 Prüevunge
 Grollen
 — Rogante Marendor
@@ -74,7 +74,7 @@ Spinnenweppe
 
 [Interlude - the orchestra settles into the driving ostinato, drums and low brass, brief and instrumental]
 
-[Verse 1 - driving and defiant, a solo female voice sings, clear and commanding over the strings, the choir is silent]
+[Verse 1 - driving and defiant over a minor-key string ostinato, a solo female voice sings, clear and commanding, the choir is silent]
 This one covers what sits above them all,
 While every repository answers its own call:
 A front door, and a crest to wear,
@@ -82,7 +82,7 @@ A song to sing, and the rules we swear,
 The shared workflows that build and ship,
 Copied by every library, so none will slip.
 
-[Chorus - slow and broad, the whole choir sings each name long and sustained over a half-time feel, and answers together on a wide arching melody, no solo voice, the orchestra hits on the downbeats]
+[Refrain - the music slows back into the same slow, broad half-time feel as the opening refrain, the whole choir sings each name long and sustained and answers together on a wide arching melody, no solo voice, the orchestra hits on the downbeats]
 Prüevunge
 Grollen
 — Rogante Marendor
@@ -108,7 +108,7 @@ Change the code until they pass, so the spec will prevail.
 Leave it better than you found it, clean up as you go.
 This trio guides us as the repos all evolve and grow.
 
-[Chorus - slow and broad, the whole choir sings each name long and sustained over a half-time feel, and answers together on a wide arching melody, no solo voice, the orchestra hits on the downbeats]
+[Refrain - the music slows back into the same slow, broad half-time feel as the opening refrain, the whole choir sings each name long and sustained and answers together on a wide arching melody, no solo voice, the orchestra hits on the downbeats]
 Prüevunge
 Grollen
 — Rogante Marendor
@@ -134,7 +134,7 @@ From dice and treasure up to dungeons, you can see.
 Try them on the website, or use them in your code,
 With over a hundred thousand tests to bear the load.
 
-[Final Chorus - slow and broad, key change into a triumphant major key, full orchestra and choir at maximum power, pipe organ and bells, the whole choir sings each name long and sustained and answers together on a wide arching melody, no solo voice]
+[Final Refrain - the same slow and broad half-time feel as the opening refrain, key change into a triumphant major key, full orchestra and choir at maximum power, pipe organ and bells, the whole choir sings each name long and sustained and answers together on a wide arching melody, no solo voice]
 Prüevunge
 Grollen
 — Rogante Marendor
@@ -207,8 +207,9 @@ Why the restructure:
 - **A choir turns foreign words into texture, and a solo voice doesn't.** In the first take, the choir singing Middle High German and the anagrams worked. A solo voice singing them came across as words nobody could follow. So the choir keeps the foreign words, as the roll call, and the solo voice sings English.
 - **The form is ours, not the genre's.** Boss themes such as *Liberi Fatali* and *One-Winged Angel* lean on an ostinato and a choir, and they are built to loop. A refrain between three verses, with the second darker and the third a return, borrows that, but neither song sings English verses, and nothing says a boss theme must be shaped this way.
 - **The roll call is the refrain.** It is word for word the same every time, in the Soundtrack Plan's order: the generators' leitmotifs, with a Middle High German word for each support library.
-- **Every word in a tag steers.** The refrain's tags say the choir "sings", not "shouts", so Suno stays on a singing chorus. Verse 2 is a solemn vow, not a lament, because a lament would sound like mourning the constitution; it keeps the contrast, with slow, hushed delivery.
+- **Every word in a tag steers.** The refrain's tags say the choir "sings", not "shouts", so Suno stays on a singing refrain. Verse 2 is a solemn vow, not a lament, because a lament would sound like mourning the constitution; it keeps the contrast, with slow, hushed delivery.
 - **Refrains rushed: slow them in the tags, the Style, and the line breaks.** The first refrain tags asked for "rhythmic unison" over "driving strings" and taiko, and put two or three names on a line, so Suno packed the syllables into the ostinato's tempo. The next attempt asks for "slow and broad", each name "long and sustained" over a "half-time feel", with a "wide arching melody", in the tags and in the Style, and puts each name on its own line. The answer, *Rogante Marendor*, is its own line each time, and the last refrain line sings it twice. If that is not enough, the fallbacks are hyphenating the syllables, and stretching vowels in the spelling.
+- **A take got the opening refrain right and rushed the rest.** One take (4:57) sang the opening refrain slow, in half-time, unrushed, then ignored it for the other three. Two guesses, both unproven. First, the Style asked for a "driving string ostinato" everywhere, and the verses are driving, so the later refrains inherited the tempo of what came before them; the opening refrain follows only the intro. The Style now keeps the ostinato to verse 1, the later refrain tags say the music "slows back into the same slow, broad half-time feel as the opening refrain", and the Style says the refrain is the same slow half-time refrain every time it returns. Second, a Cover follows the first take's tempo map, and the first take's later sections are fast. If the next take still rushes, generate fresh with the Sample instead of covering, or fix single refrains with Replace Section if the plan allows it.
 - **Every refrain is followed by a short instrumental passage.** After the opening refrain the orchestra settles into the ostinato, before verse 2 a breakdown gives the hush room, before verse 3 a build brings the energy back, and after the final refrain the outro takes over. They are marked brief, because Suno decides how long they last. If the song nears the 8:00 cap, drop the first interlude.
 
 Lessons from the first take, still true for the next one:
