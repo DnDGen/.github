@@ -66,6 +66,8 @@ Centaur Rege, Erchant Grace
 Enge Nocturne, Ongen Gunde, Spinnenweppe
 — Rogante Marendor, Rogante Marendor
 
+[Interlude - the orchestra settles into the driving ostinato, drums and low brass, brief and instrumental]
+
 [Verse 1 - driving and defiant, a solo female voice sings, clear and commanding over the strings, the choir is silent]
 This one covers what sits above them all,
 While every repository answers its own call:
@@ -89,10 +91,10 @@ Enge Nocturne, Ongen Gunde, Spinnenweppe
 [Verse 2 - slow and hushed, a solemn vow sworn in a vast stone hall, a solo female voice alone over soft strings and a low pulse, the choir is silent]
 Three principles are written, and we swear them true:
 Consistency is king, in everything we do.
-Tests are the spec: we write them, and watch them fail,
-Then change the code until they pass, and the spec will prevail.
-Leave it better than you found it, and keep it that way,
-It supersedes other practices, in every repository, come what may.
+Tests are the spec: write them first and watch them fail.
+Change the code until they pass, so the spec will prevail.
+Leave it better than you found it, clean up as you go.
+This trio guides us as the repos all evolve and grow.
 
 [Chorus - the whole choir sings each pair of names in rhythmic unison, powerful and full-voiced, and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
 Prüevunge, Grollen
@@ -109,8 +111,8 @@ Enge Nocturne, Ongen Gunde, Spinnenweppe
 [Verse 3 - full-throttle and triumphant, a solo female voice sings, clear and commanding above the full orchestra, the choir is silent]
 This one covers what sits above them all,
 While every repository answers its own call:
-Random generators for Dungeons and Dragons, by the score,
-From dice and treasure to dungeons, and more,
+Random generators for D&D three-point-five,
+From dice and treasure to dungeons, all live,
 Try them on the website, or use them in your code,
 With over a hundred thousand tests to bear the load.
 
@@ -159,12 +161,12 @@ The generators' leitmotifs are in the [Leitmotifs](#leitmotifs) table. The Middl
 | Copied by every library, so none will slip. | `README.md`: "the files a library copies to use them" |
 | Three principles are written, and we swear them true: | `constitution/CONSTITUTION.md`: "There are about three core principles" |
 | Consistency is king, in everything we do. | `constitution/CONSTITUTION.md`: "Consistency Is King" |
-| Tests are the spec: we write them, and watch them fail, | `constitution/CONSTITUTION.md`: "Tests Are the Spec", "write or change the tests first, see them fail for the expected reason" |
-| Then change the code until they pass, and the spec will prevail. | `constitution/CONSTITUTION.md`: "then change the code until they pass" |
-| Leave it better than you found it, and keep it that way, | `constitution/CONSTITUTION.md`: "Leave It Better Than You Found It" |
-| It supersedes other practices, in every repository, come what may. | `constitution/CONSTITUTION.md`: "supersedes other practices in every DnDGen repository" |
-| Random generators for Dungeons and Dragons, by the score, | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
-| From dice and treasure to dungeons, and more, | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons" |
+| Tests are the spec: write them first and watch them fail. | `constitution/CONSTITUTION.md`: "Tests Are the Spec", "write or change the tests first, see them fail for the expected reason" |
+| Change the code until they pass, so the spec will prevail. | `constitution/CONSTITUTION.md`: "then change the code until they pass" |
+| Leave it better than you found it, clean up as you go. | `constitution/CONSTITUTION.md`: "Leave It Better Than You Found It" |
+| This trio guides us as the repos all evolve and grow. | `constitution/CONSTITUTION.md`: "Rule of three, at every level"<br>`constitution/CONSTITUTION.md`: "This constitution supersedes other practices in every DnDGen repository" |
+| Random generators for D&D three-point-five, | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
+| From dice and treasure to dungeons, all live, | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons" |
 | Try them on the website, or use them in your code, | `profile/README.md`: "you can try them all at", "a C# library you can use in your own code" |
 | With over a hundred thousand tests to bear the load. | `profile/README.md`: "over 100,000 tests" |
 | ROGANTE MARENDOR! | `theme-song/README.md`: "Rogante Marendor" |
@@ -179,7 +181,7 @@ Why the restructure:
 - **The form is ours, not the genre's.** Boss themes such as *Liberi Fatali* and *One-Winged Angel* lean on an ostinato and a choir, and they are built to loop. A refrain between three verses, with the second darker and the third a return, borrows that, but neither song sings English verses, and nothing says a boss theme must be shaped this way.
 - **The roll call is the refrain.** It is word for word the same every time, in the Soundtrack Plan's order: the generators' leitmotifs, with a Middle High German word for each support library.
 - **Every word in a tag steers.** The refrain's tags say the choir "sings", not "shouts", so Suno stays on a singing chorus. Verse 2 is a solemn vow, not a lament, because a lament would sound like mourning the constitution; it keeps the contrast, with slow, hushed delivery.
-- **Short instrumental tags frame the verses.** A breakdown before verse 2 gives the hush room, and a build before verse 3 brings the energy back. They are marked brief, because Suno decides how long they last.
+- **Every refrain is followed by a short instrumental passage.** After the opening refrain the orchestra settles into the ostinato, before verse 2 a breakdown gives the hush room, before verse 3 a build brings the energy back, and after the final refrain the outro takes over. They are marked brief, because Suno decides how long they last. If the song nears the 8:00 cap, drop the first interlude.
 
 Lessons from the first take, still true for the next one:
 
