@@ -2,7 +2,7 @@
 
 [![Theme Song](https://img.shields.io/badge/theme_song-Suno-ff69b4)](https://suno.com/s/bv8TJG5bYGeL21dp)
 
-Random generators for Dungeons & Dragons 3.X: dice, treasure, characters, creatures, encounters, and whole dungeons.
+Random generators for Dungeons & Dragons 3.X: dice, treasure, characters, creatures, encounters, and dungeons, built one area at a time.
 Each generator is a C# library you can use in your own code, and you can try them all at [dndgen.com](http://dndgen.com/).
 
 Random generators are hard to test, because a bug might only show up on one roll in thousands.
