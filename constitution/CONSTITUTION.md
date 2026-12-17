@@ -67,6 +67,18 @@ follow the code without comments. Design follows SOLID, with each concern kept i
   what the code cannot say:
   - **I.3.c.i `//INFO:`** why a choice was made, typically so a later change doesn't undo it and
     break things.
+    - **Published sources are cited.** A table or rule taken from a published source is cited, with
+      the book, table, and page (or a link), in the test that pins it, as an `//INFO:` comment. That
+      is the one comment this constitution expects, so it counts as a human asking for one. Anything
+      not cited is assumed to have been invented by the maintainers; invented content needs no mark.
+      A deliberate change to a cited table (a renamed row, a changed value) is noted in an `//INFO:`
+      next to the citation, with the reason. Differences are only noted inside a cited place.
+      - *Example (DungeonGen's `LowLevelTrapsTests`):*
+        ```C#
+        //INFO: Source: DMG 3.5, Table 3-19: Random Traps CR 1-3 (p. 82) for the traps and their percentile ranges, and Sample Traps (pp. 70-71) for their stats.
+        ...
+        //INFO: The book calls this "Razor-Wire across Hallway"; it says "area" because the trap may be in a room and not a hallway.
+        ```
   - **I.3.c.ii `//HACK:`** an acknowledged poor solution.
   - **I.3.c.iii `//BUG:`** an acknowledged known defect.
 
@@ -249,4 +261,4 @@ This constitution supersedes other practices in every DnDGen repository.
   repository's additions, citing them by label. A deviation MUST be justified in the pull request,
   or the change is not merged.
 
-**Version**: 1.2.0 | **Ratified**: 2026-10-27 | **Last Amended**: 2026-12-14
+**Version**: 1.3.0 | **Ratified**: 2026-10-27 | **Last Amended**: 2026-12-18
