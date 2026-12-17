@@ -13,4 +13,4 @@ this one covers what sits above them all.
 
 The main theme's lyrics come from the organisation's page, so a change to
 [profile/README.md](profile/README.md) gets a song check: see the theme song's
-[Remixing](theme-song/README.md#remixing) section.
+[Updating](theme-song/README.md#updating) section.

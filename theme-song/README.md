@@ -2,119 +2,210 @@
 
 [![Rogante Marendor album art](cover.png)](https://suno.com/s/bv8TJG5bYGeL21dp)
 
-The DnDGen theme song: an orchestral boss battle theme, sung by a choir in Latin and Middle High German.
-It is the overture for the whole organization, so its lyrics come from the [organization README](../profile/README.md),
-and it introduces the leitmotif for each generator.
+The DnDGen theme song: an orchestral boss battle theme in which a choir shouts every repository's leitmotif, and a solo voice sings the verses in plain English.
+It is the overture for the whole organization, and its verses come from what this repository holds: its [README](../README.md), the [constitution](../constitution/CONSTITUTION.md), and the [organization README](../profile/README.md).
 
 **Listen on [Suno](https://suno.com/s/bv8TJG5bYGeL21dp).**
 
-## Remixing
+## Updating
 
-The song follows the organization README. Most changes won't need a new version, but when the README changes in a way the song should reflect:
+This song draws from three files in this repository:
 
-1. Update the lyrics and translation below to match the new README.
-2. Remix the song in Suno with the updated lyrics.
-3. Update the Suno link here and in the organization README.
+- [`README.md`](../README.md): what this repository holds (verse 1)
+- [`constitution/CONSTITUTION.md`](../constitution/CONSTITUTION.md): the three principles (verse 2)
+- [`profile/README.md`](../profile/README.md): the organization's page (verse 3, and the roll call)
+
+Every pull request that changes one of those files gets a song check:
+
+1. If the change rewords or removes a phrase in the Sources table below, the song needs updating.
+   The tests catch this one: they fail and list every quoted phrase that is no longer in its file.
+2. Otherwise, if the change alters the high-level ideas or vibe of a source, the song needs updating.
+   The constitution is sung only by its three principles and its rule of three, so an amendment to the points under a principle never needs a song update.
+   A new, renamed, or removed principle does.
+3. A repository added to the organization's page adds its word to the roll call, in the [Soundtrack Plan](#soundtrack-plan)'s order: its leitmotif for a generator, or a Middle High German word for a support library.
+4. Otherwise, it doesn't. Changes to the Theme Song badge, the Soundtrack table, or the Soundtrack Plan never need a song update.
+
+When the song needs updating, it happens in the same pull request:
+
+1. The contributor updates the Lyrics and Sources here to match the changed files.
+   Names are sung as words, never as code. The choir sings only the roll call; the solo voice sings the English verses.
+2. The maintainer makes the new song in Suno:
+   - **Cover the current song**, so the theme stays recognizably the same song as it evolves.
+   - Use the Title, Style, and Lyrics from this page. **Leave the Style as it is**: only the lyrics change.
+   - **Turn Variety all the way down**, so Suno keeps to the Style instead of straying from it.
+   - Pick the take. The new take replaces the old one.
+   - **Publish it**, so anyone with the link can find and hear it.
+3. The maintainer updates the Suno link here and in the organization README (the badge and the Soundtrack row), and adds anything learned to the Suno Notes.
+
+## Title
+
+```
+Rogante Marendor -DnDGen Main Theme-
+```
 
 ## Style
 
 ```
-Epic cinematic video game boss battle theme, JRPG final-boss hybrid orchestral score with modern trailer-music production, Massive choir chanting in Latin and Middle High German, with a distant solo soprano, Opens with an ominous low drone and a lone horn stating a heroic leitmotif, Explodes into a relentless boss fight: driving minor-key string ostinato, thundering taiko and epic drums, punchy modern drum kit, deep brass braams, sub-bass hits and risers, choir hammering in rhythmic unison with call-and-response shouts, Drops into a tragic lament: choir and soft strings over a low pulse, vast and sorrowful, Builds to a final-phase climax: full orchestra and choir at maximum power, pipe organ, bells, soaring horns restating the leitmotif in a triumphant major key, huge cymbal swells, Ends with the lone horn and hushed choir fading into a rumble of distant thunder, Big, wide, hard-hitting soundtrack mix, deadly serious about rolling dice
+Epic video game boss battle theme, orchestral with a driving minor-key string ostinato, thundering taiko and drums, deep brass braams, pipe organ and bells. A massive choir shouts the names in rhythmic unison in Latin and Middle High German, the same refrain every time. Between refrains a solo female voice sings the English verses, clear and commanding above the orchestra, every word crisp. Verse one is driving and defiant. Verse two drops into a hushed lament, the solo voice alone over soft strings and a low pulse, vast and sorrowful. Verse three surges back to full-throttle energy, and the final refrain lifts into a triumphant major key with full orchestra and choir at maximum power. Opens with an ominous low drone and a lone horn stating the leitmotif, and ends with the horn and a hushed choir fading into distant thunder. Big, wide, hard-hitting soundtrack mix.
 ```
 
 ## Lyrics
 
 ```
-[Intro - ominous low drone, lone horn states the leitmotif]
-
-[Distant solo soprano]
+[Intro - ominous low drone, a lone horn states the leitmotif, the choir hushed]
 Rogante Marendor
-(Rogante Marendor)
+— Rogante Marendor
 
-[Choir enters, hushed, building]
-Uns ist in alten maeren
-Wunders vil geseit
-Cryptae et dracones
-Editio tertia
-Alea iacta est
-(Alea iacta est)
+[Chorus - the whole choir shouts each pair of names in rhythmic unison and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
+Prüevunge, Grollen
+— Rogante Marendor
+Der grunt, Argenteus Re
+— Rogante Marendor
+Centaur Rege, Erchant Grace
+— Rogante Marendor
+Enge Nocturne, Ongen Gunde, Spinnenweppe
+— Rogante Marendor, Rogante Marendor
 
-[Boss Battle - driving strings, thundering taiko and drums, brass braams, choir in unison, call and response]
-Iacite aleas!
-Der wurfel vellet!
-(Grollen! Grollen!)
-Hort unde zouber, wafen guot!
-(Argenteus Re!)
-Recken wol gewafent!
-(Erchant Grace!)
-Wunder unde wurme!
-(Centaur Rege!)
-Strit in der enge!
-(Enge Nocturne!)
-Kerker gar!
-(Ongen Gunde!)
-Rogante Marendor!
-Rogante Marendor!
+[Verse 1 - driving and defiant, a solo female voice sings, clear and commanding over the strings, the choir is silent]
+Here is what the whole organisation shares,
+Each repository tells its own tale,
+This one covers what sits above them all:
+A front door, a song, and a crest,
+The rules we build by, and how we ship the rest.
 
-[Lament - choir and soft strings over a low pulse]
-Ein valsch verborgen
-In tusent wurfen
-Unde schinet in einem
-In einem
-(In einem)
+[Chorus - the whole choir shouts each pair of names in rhythmic unison and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
+Prüevunge, Grollen
+— Rogante Marendor
+Der grunt, Argenteus Re
+— Rogante Marendor
+Centaur Rege, Erchant Grace
+— Rogante Marendor
+Enge Nocturne, Ongen Gunde, Spinnenweppe
+— Rogante Marendor, Rogante Marendor
 
-[Final Phase - full orchestra and choir at maximum power, organ, bells, horns restate the leitmotif]
-Aber unde aber!
-Wir suochen den wurf, der ez brichet!
-Mer danne hundert tusent pruevunge!
-Electores centesimae et collectionis!
-Der grunt under in allen
-Bibliotheca, in dinem werke
-Cryptae et dracones!
-ALEA IACTA EST!
+[Verse 2 - Lament, hushed and slow, a solo female voice alone over soft strings and a low pulse, vast and sorrowful, the choir is silent]
+Three principles are written, and they bind us all.
+Consistency is king.
+Consistency is the first test of any change.
+Tests are the spec:
+We write the tests first, and we watch them fail,
+Then change the code until they pass.
+Leave it better than you found it.
+This constitution supersedes other practices in every repository.
+
+[Chorus - the whole choir shouts each pair of names in rhythmic unison and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
+Prüevunge, Grollen
+— Rogante Marendor
+Der grunt, Argenteus Re
+— Rogante Marendor
+Centaur Rege, Erchant Grace
+— Rogante Marendor
+Enge Nocturne, Ongen Gunde, Spinnenweppe
+— Rogante Marendor, Rogante Marendor
+
+[Interlude - the strings surge back to the driving rhythm, thundering taiko and drums, brass braams]
+
+[Verse 3 - full-throttle and triumphant, a solo female voice sings, clear and commanding above the full orchestra, the choir is silent]
+Here is what the whole organisation shares,
+Each repository tells its own tale,
+Random generators for Dungeons and Dragons,
+Dice and treasure, creatures, characters, dungeons,
+A library for your own code, and a website to try them all,
+Over a hundred thousand tests to keep them true.
+
+[Final Chorus - key change into a triumphant major key, full orchestra and choir at maximum power, pipe organ and bells, the whole choir shouts each pair of names in rhythmic unison and answers together, no solo voice]
+Prüevunge, Grollen
+— Rogante Marendor
+Der grunt, Argenteus Re
+— Rogante Marendor
+Centaur Rege, Erchant Grace
+— Rogante Marendor
+Enge Nocturne, Ongen Gunde, Spinnenweppe
+— Rogante Marendor, Rogante Marendor
 ROGANTE MARENDOR!
 
-[Epilogue - lone horn returns to the leitmotif, choir hushed, fading]
-Rogante Marendor
-(Grollen)
-Alea iacta est
-
-[Outro - rumbling sound of distant thunder, soft timpani roll, fading to silence]
+[Outro - the lone horn returns to the leitmotif, the choir hushed, fading into the rumble of distant thunder]
 [End]
 ```
 
-## Translation
+The roll call is the choir's, and is the same every time. Its words:
 
-Names are in Latin (or are anagrams), descriptions are in Middle High German (MHG), and the dice refrain is Latin.
-The MHG is approximate.
-
-| Lyric | Language | English | From the README |
+| Word | Language | English | For |
 |---|---|---|---|
-| Rogante Marendor | Anagram | RANDOM GENERATOR | "Random generators" |
-| Uns ist in alten maeren / Wunders vil geseit | MHG | In old tales, many wonders are told to us | Not from the README: the opening line of the *Nibelungenlied* |
-| Cryptae et dracones | Latin | Dungeons and dragons | "Dungeons & Dragons 3.X" |
-| Editio tertia | Latin | Third edition | "3.X" |
-| Alea iacta est | Latin | The die is cast | Dice |
-| Iacite aleas | Latin | Throw the dice | Dice |
-| Der wurfel vellet | MHG | The die falls | RollGen: "Dice rolls" |
-| Hort unde zouber, wafen guot | MHG | Hoard and magic, good weapons | TreasureGen: "Equipment and magic items" |
-| Recken wol gewafent | MHG | Warriors, well armed | CharacterGen: "Fully equipped NPCs" |
-| Wunder unde wurme | MHG | Monsters and wyrms | CreatureGen: "Fleshed-out creatures" |
-| Strit in der enge | MHG | Battle in the narrow pass | EncounterGen: "Encounters" |
-| Kerker gar | MHG | Whole dungeons | DungeonGen: "whole dungeons" |
-| Ein valsch verborgen / In tusent wurfen / Unde schinet in einem | MHG | A flaw, hidden in a thousand rolls, and it shows in one | "a bug might only show up on one roll in thousands" |
-| Aber unde aber | MHG | Again and again | Stress: "over and over" |
-| Wir suochen den wurf, der ez brichet | MHG | We seek the roll that breaks it | "looking for the roll that breaks it" |
-| Mer danne hundert tusent pruevunge | MHG | More than a hundred thousand tests | "over 100,000 tests" |
-| Electores centesimae et collectionis | Latin | Selectors of Percentile and Collection | Infrastructure: "the Percentile and Collection selectors" |
-| Der grunt under in allen | MHG | The ground beneath them all | Infrastructure: "Core objects shared by the generators" |
-| Bibliotheca, in dinem werke | Latin, MHG | A library, in your work | "a C# library you can use in your own code" |
+| Rogante Marendor | Anagram | RANDOM GENERATOR | The whole organization |
+| Prüevunge | Middle High German | Tests, trials | Stress, which has no leitmotif |
+| Der grunt | Middle High German | The ground | Infrastructure, which has no leitmotif |
+| Spinnenweppe | Middle High German | Spider web | Web, which has no leitmotif |
+
+The generators' leitmotifs are in the [Leitmotifs](#leitmotifs) table. The Middle High German is approximate, and it is flavor, as the anagrams are.
+
+## Sources
+
+| Lyric | Sources |
+|---|---|
+| Rogante Marendor | `theme-song/README.md`: "Rogante Marendor"<br>`profile/README.md`: "Random generators" (the anagram of RANDOM GENERATOR) |
+| — Rogante Marendor | `theme-song/README.md`: "Rogante Marendor" |
+| Prüevunge, Grollen | `profile/README.md`: "Stress-tests random generators" (Prüevunge is Middle High German for tests)<br>`theme-song/README.md`: "Grollen" |
+| Der grunt, Argenteus Re | `profile/README.md`: "Core objects shared by the generators" (Der grunt is the ground they share)<br>`theme-song/README.md`: "Argenteus Re" |
+| Centaur Rege, Erchant Grace | `theme-song/README.md`: "Centaur Rege", "Erchant Grace" |
+| Enge Nocturne, Ongen Gunde, Spinnenweppe | `theme-song/README.md`: "Enge Nocturne", "Ongen Gunde"<br>`profile/README.md`: "The APIs and website" (Spinnenweppe is Middle High German for spider web) |
+| — Rogante Marendor, Rogante Marendor | `theme-song/README.md`: "Rogante Marendor" |
+| Here is what the whole organisation shares, | `README.md`: "What the whole DnDGen organisation shares" |
+| Each repository tells its own tale, | `README.md`: "Each repository's own README covers that repository" |
+| This one covers what sits above them all: | `README.md`: "this one covers what sits above them all" |
+| A front door, a song, and a crest, | `README.md`: "The organisation's page", "the DnDGen main theme", "The DnDGen avatar" |
+| The rules we build by, and how we ship the rest. | `README.md`: "The DnDGen constitution every repository is built by", "How every DnDGen NuGet library builds and releases" |
+| Three principles are written, and they bind us all. | `constitution/CONSTITUTION.md`: "There are about three core principles" |
+| Consistency is king. | `constitution/CONSTITUTION.md`: "Consistency Is King" |
+| Consistency is the first test of any change. | `constitution/CONSTITUTION.md`: "Consistency is the first test of any change" |
+| Tests are the spec: | `constitution/CONSTITUTION.md`: "Tests Are the Spec" |
+| We write the tests first, and we watch them fail, | `constitution/CONSTITUTION.md`: "write or change the tests first, see them fail for the expected reason" |
+| Then change the code until they pass. | `constitution/CONSTITUTION.md`: "then change the code until they pass" |
+| Leave it better than you found it. | `constitution/CONSTITUTION.md`: "Leave It Better Than You Found It" |
+| This constitution supersedes other practices in every repository. | `constitution/CONSTITUTION.md`: "This constitution supersedes other practices in every DnDGen repository" |
+| Random generators for Dungeons and Dragons, | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
+| Dice and treasure, creatures, characters, dungeons, | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons" |
+| A library for your own code, and a website to try them all, | `profile/README.md`: "a C# library you can use in your own code", "you can try them all at" |
+| Over a hundred thousand tests to keep them true. | `profile/README.md`: "over 100,000 tests" |
+| ROGANTE MARENDOR! | `theme-song/README.md`: "Rogante Marendor" |
+
+## Suno Notes
+
+This version of the song has not been through Suno yet. It is a restructure of the first take, and the first attempt covers that take with the new Style and Lyrics, which is the one time the Style changes. If the cover keeps fighting the new shape, generate fresh instead: a draft that Samples the first take's "Rogante Marendor" snippet, with Variety all the way down.
+
+Why the restructure:
+
+- **A choir turns foreign words into texture, and a solo voice doesn't.** In the first take, the choir singing Middle High German and the anagrams worked. A solo voice singing them came across as words nobody could follow. So the choir keeps the foreign words, as the roll call, and the solo voice sings English.
+- **The form is ours, not the genre's.** Boss themes such as *Liberi Fatali* and *One-Winged Angel* lean on an ostinato and a choir, and they are built to loop. A refrain between three verses, with the second darker and the third a return, borrows that, but neither song sings English verses, and nothing says a boss theme must be shaped this way.
+- **The roll call is the refrain.** It is word for word the same every time, in the Soundtrack Plan's order: the generators' leitmotifs, with a Middle High German word for each support library.
+
+Lessons from the first take, still true for the next one:
+
+- **Name the sound, not the tradition.** Composer names, "Romantic", and tempo markings like Lento and Adagio made it sound like a concert hall. Boss battle and trailer music words (taiko, braams, risers, final phase) got the cinematic sound.
+- **German can turn into growled or spoken vocals.** One take growled the German, and another spoke some of it. The roll call is short names, not sentences, to give it less to growl.
+- **Don't over-steer.** An attempt to split the voices (female calls, male answers), add a `[Call and Response]` tag, and replace the repeated openings with new calls made the German growl again and dropped the *Rogante Marendor* echo. The voices are assigned in each section's tag and in the Style, in plain words, and no further.
+- **Parentheses made the second voice in the first take, and Suno still dropped some of them.** The answers here are ordinary lines with an em dash, as in the siblings' songs, and the voices are named in every section tag.
+- **The Sample's snippet is the first take's.** The siblings' drafts Sample the first take's "Rogante Marendor" snippet, 3:00.0 to 3:17.1. When the reworked song replaces that take, its timing differs, so a new snippet has to be found before the next song is drafted.
+- **Limits:** 1,000 characters for the style, 80 for the title, 5,000 for the lyrics.
+
+## Album Art
+
+[cover.png](cover.png) is rendered from [cover.html](cover.html), which you can open in any browser.
+To render it again at 1500 × 1500:
+
+```
+msedge --headless --hide-scrollbars --allow-file-access-from-files --window-size=1500,1500 --screenshot=cover.png cover.html
+```
+
+- The d20 is the dndgen.com loading spinner, from [DnDGen.Web](https://github.com/DnDGen/DnDGen.Web/blob/main/dndgen-web/src/assets/loadingDice.svg), originally from [a gist by hperantunes](https://gist.github.com/hperantunes/f4c2fd407c2ea74c6c9d). The ghost copies behind it are its spin: every roll that came before.
+- The title is set in [Cinzel](https://github.com/NDISCOVER/Cinzel), included as [Cinzel.ttf](Cinzel.ttf) under the [SIL Open Font License](Cinzel-OFL.txt).
 
 ## Leitmotifs
 
 Each generator has a secret name: an anagram of its repository name.
-The choir shouts them in the Boss Battle, and each generator's own theme song should bring its name back.
+The choir shouts them in the roll call, and each generator's own theme song should bring its name back.
 The support libraries (Stress, Infrastructure, and Web) have no leitmotif: their songs describe their READMEs as they are.
+The roll call gives each of them a Middle High German word instead (see the Lyrics).
 
 | Repository | Leitmotif | Meaning |
 |---|---|---|
@@ -128,8 +219,8 @@ The support libraries (Stress, Infrastructure, and Web) have no leitmotif: their
 
 ## Soundtrack Plan
 
-Each repository will get its own theme, like the areas of an RPG soundtrack: different genres, tied together by their leitmotifs.
-These genres are proposals until each song is written; a written song's row links to it.
+Each repository has its own theme, like the areas of an RPG soundtrack: a different genre each, tied together by their leitmotifs.
+Each row links to the song and its record, and the main theme's roll call sings the repositories in this order.
 
 | Repository | Genre | Area |
 |---|---|---|
@@ -147,34 +238,12 @@ These genres are proposals until each song is written; a written song's row link
 
 Every repository gets a theme song, including any new one:
 
-1. **Plan it.** Add the repository to the Soundtrack Plan with a proposed genre and area. A generator also gets a
+1. **Plan it.** Add the repository to the Soundtrack Plan with a proposed genre and area, and give it a word in the main theme's roll call. A generator also gets a
    leitmotif, an anagram of its repository name; the support libraries don't.
 2. **Write it from the README.** The lyrics come from the repository's README, sung as words, never as code: no
    method calls, property names, commands, or formulas. The song is recorded in that repository's
    `docs/theme-song/README.md`, with its sources, album art, and update procedure.
    [DnDGen.Stress](https://github.com/DnDGen/DnDGen.Stress/blob/main/docs/theme-song/README.md) is the first example.
 3. **Start from the main theme.** Every draft before the song first merges (v0.1, v0.2, and so on) is a fresh
-   generation that Samples this song's "Rogante Marendor" snippet, 3:00.0 to 3:17.1. The take that merges is v1,
+   generation that Samples the main theme's "Rogante Marendor" snippet, 3:00.0 to 3:17.1 of the first take,
    and each update after that Covers the repository's current song instead.
-
-## Suno Notes
-
-Lessons from generating this song, for the next remix:
-
-- **Name the sound, not the tradition.** Composer names, "Romantic", and tempo markings like Lento and Adagio made it sound like a concert hall. Boss battle and trailer music words (taiko, braams, risers, final phase) got the cinematic sound.
-- **German can turn into growled or spoken vocals.** The other take of this generation growled the German, and this one speaks some of it later on.
-- **Parentheses make the second voice.** They give the call-and-response its contrast, so keep them. Suno will still sometimes drop a response: this take skips *Argenteus Re*.
-- **Don't over-steer.** A later attempt to split the voices (female calls, male answers), add a `[Call and Response]` tag, and replace the repeated openings with MHG calls made the German growl again and dropped the *Rogante Marendor* echo.
-- **Limits:** 1,000 characters for the style, 80 for the title. Replace Section, which would fix a single dropped response, is not on the free plan.
-
-## Album Art
-
-[cover.png](cover.png) is rendered from [cover.html](cover.html), which you can open in any browser.
-To render it again at 1500 × 1500:
-
-```
-msedge --headless --hide-scrollbars --allow-file-access-from-files --window-size=1500,1500 --screenshot=cover.png cover.html
-```
-
-- The d20 is the dndgen.com loading spinner, from [DnDGen.Web](https://github.com/DnDGen/DnDGen.Web/blob/main/dndgen-web/src/assets/loadingDice.svg), originally from [a gist by hperantunes](https://gist.github.com/hperantunes/f4c2fd407c2ea74c6c9d). The ghost copies behind it are its spin: every roll that came before.
-- The title is set in [Cinzel](https://github.com/NDISCOVER/Cinzel), included as [Cinzel.ttf](Cinzel.ttf) under the [SIL Open Font License](Cinzel-OFL.txt).
