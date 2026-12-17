@@ -2,7 +2,7 @@
 
 [![Rogante Marendor album art](cover.png)](https://suno.com/s/bv8TJG5bYGeL21dp)
 
-The DnDGen theme song: an orchestral boss battle theme in which a choir shouts every repository's leitmotif, and a solo voice sings the verses in plain English.
+The DnDGen theme song: an orchestral boss battle theme in which a choir sings every repository's leitmotif, and a solo voice sings the verses in plain English.
 It is the overture for the whole organization, and its verses come from what this repository holds: its [README](../README.md), the [constitution](../constitution/CONSTITUTION.md), and the [organization README](../profile/README.md).
 
 **Listen on [Suno](https://suno.com/s/bv8TJG5bYGeL21dp).**
@@ -46,7 +46,7 @@ Rogante Marendor -DnDGen Main Theme-
 ## Style
 
 ```
-Epic video game boss battle theme, orchestral with a driving minor-key string ostinato, thundering taiko and drums, deep brass braams, pipe organ and bells. A massive choir shouts the names in rhythmic unison in Latin and Middle High German, the same refrain every time. Between refrains a solo female voice sings the English verses, clear and commanding above the orchestra, every word crisp. Verse one is driving and defiant. Verse two drops into a hushed lament, the solo voice alone over soft strings and a low pulse, vast and sorrowful. Verse three surges back to full-throttle energy, and the final refrain lifts into a triumphant major key with full orchestra and choir at maximum power. Opens with an ominous low drone and a lone horn stating the leitmotif, and ends with the horn and a hushed choir fading into distant thunder. Big, wide, hard-hitting soundtrack mix.
+Epic video game boss battle theme, orchestral with a driving minor-key string ostinato, thundering taiko and drums, deep brass braams, pipe organ and bells. The refrain is a massive choir singing the names in rhythmic unison, powerful and full-voiced, in Latin and Middle High German, the same every time. Between refrains a solo female voice sings the English verses, clear and commanding above the orchestra, every word crisp. Verse one is driving and defiant. Verse two drops to a slow, hushed vow, the solo voice alone over soft strings and a low pulse, solemn and vast. Verse three surges back to full-throttle energy, and the final refrain lifts into a triumphant major key with full orchestra and choir at maximum power. Opens with an ominous low drone and a lone horn stating the leitmotif, and ends with the horn and a hushed choir fading into distant thunder. Big, wide, hard-hitting soundtrack mix.
 ```
 
 ## Lyrics
@@ -56,7 +56,7 @@ Epic video game boss battle theme, orchestral with a driving minor-key string os
 Rogante Marendor
 — Rogante Marendor
 
-[Chorus - the whole choir shouts each pair of names in rhythmic unison and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
+[Chorus - the whole choir sings each pair of names in rhythmic unison, powerful and full-voiced, and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
 Prüevunge, Grollen
 — Rogante Marendor
 Der grunt, Argenteus Re
@@ -67,13 +67,14 @@ Enge Nocturne, Ongen Gunde, Spinnenweppe
 — Rogante Marendor, Rogante Marendor
 
 [Verse 1 - driving and defiant, a solo female voice sings, clear and commanding over the strings, the choir is silent]
-Here is what the whole organisation shares,
-Each repository tells its own tale,
-This one covers what sits above them all:
-A front door, a song, and a crest,
-The rules we build by, and how we ship the rest.
+This one covers what sits above them all,
+While every repository answers its own call:
+A front door, and a crest to wear,
+A song to sing, and the rules we swear,
+The shared workflows that build and ship,
+Copied by every library, so none will slip.
 
-[Chorus - the whole choir shouts each pair of names in rhythmic unison and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
+[Chorus - the whole choir sings each pair of names in rhythmic unison, powerful and full-voiced, and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
 Prüevunge, Grollen
 — Rogante Marendor
 Der grunt, Argenteus Re
@@ -83,17 +84,17 @@ Centaur Rege, Erchant Grace
 Enge Nocturne, Ongen Gunde, Spinnenweppe
 — Rogante Marendor, Rogante Marendor
 
-[Verse 2 - Lament, hushed and slow, a solo female voice alone over soft strings and a low pulse, vast and sorrowful, the choir is silent]
-Three principles are written, and they bind us all.
-Consistency is king.
-Consistency is the first test of any change.
-Tests are the spec:
-We write the tests first, and we watch them fail,
-Then change the code until they pass.
-Leave it better than you found it.
-This constitution supersedes other practices in every repository.
+[Breakdown - the orchestra falls away to a low pulse and soft strings, brief and instrumental]
 
-[Chorus - the whole choir shouts each pair of names in rhythmic unison and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
+[Verse 2 - slow and hushed, a solemn vow sworn in a vast stone hall, a solo female voice alone over soft strings and a low pulse, the choir is silent]
+Three principles are written, and we swear them true:
+Consistency is king, in everything we do.
+Tests are the spec: we write them, and watch them fail,
+Then change the code until they pass, and the spec will prevail.
+Leave it better than you found it, and keep it that way,
+It supersedes other practices, in every repository, come what may.
+
+[Chorus - the whole choir sings each pair of names in rhythmic unison, powerful and full-voiced, and answers together, no solo voice, driving strings, thundering taiko and drums, brass braams]
 Prüevunge, Grollen
 — Rogante Marendor
 Der grunt, Argenteus Re
@@ -103,17 +104,17 @@ Centaur Rege, Erchant Grace
 Enge Nocturne, Ongen Gunde, Spinnenweppe
 — Rogante Marendor, Rogante Marendor
 
-[Interlude - the strings surge back to the driving rhythm, thundering taiko and drums, brass braams]
+[Build - the strings surge back to the driving rhythm, thundering taiko and drums, brass braams, brief and instrumental]
 
 [Verse 3 - full-throttle and triumphant, a solo female voice sings, clear and commanding above the full orchestra, the choir is silent]
-Here is what the whole organisation shares,
-Each repository tells its own tale,
-Random generators for Dungeons and Dragons,
-Dice and treasure, creatures, characters, dungeons,
-A library for your own code, and a website to try them all,
-Over a hundred thousand tests to keep them true.
+This one covers what sits above them all,
+While every repository answers its own call:
+Random generators for Dungeons and Dragons, by the score,
+From dice and treasure to dungeons, and more,
+Try them on the website, or use them in your code,
+With over a hundred thousand tests to bear the load.
 
-[Final Chorus - key change into a triumphant major key, full orchestra and choir at maximum power, pipe organ and bells, the whole choir shouts each pair of names in rhythmic unison and answers together, no solo voice]
+[Final Chorus - key change into a triumphant major key, full orchestra and choir at maximum power, pipe organ and bells, the whole choir sings each pair of names in rhythmic unison and answers together, no solo voice]
 Prüevunge, Grollen
 — Rogante Marendor
 Der grunt, Argenteus Re
@@ -150,23 +151,22 @@ The generators' leitmotifs are in the [Leitmotifs](#leitmotifs) table. The Middl
 | Centaur Rege, Erchant Grace | `theme-song/README.md`: "Centaur Rege", "Erchant Grace" |
 | Enge Nocturne, Ongen Gunde, Spinnenweppe | `theme-song/README.md`: "Enge Nocturne", "Ongen Gunde"<br>`profile/README.md`: "The APIs and website" (Spinnenweppe is Middle High German for spider web) |
 | — Rogante Marendor, Rogante Marendor | `theme-song/README.md`: "Rogante Marendor" |
-| Here is what the whole organisation shares, | `README.md`: "What the whole DnDGen organisation shares" |
-| Each repository tells its own tale, | `README.md`: "Each repository's own README covers that repository" |
-| This one covers what sits above them all: | `README.md`: "this one covers what sits above them all" |
-| A front door, a song, and a crest, | `README.md`: "The organisation's page", "the DnDGen main theme", "The DnDGen avatar" |
-| The rules we build by, and how we ship the rest. | `README.md`: "The DnDGen constitution every repository is built by", "How every DnDGen NuGet library builds and releases" |
-| Three principles are written, and they bind us all. | `constitution/CONSTITUTION.md`: "There are about three core principles" |
-| Consistency is king. | `constitution/CONSTITUTION.md`: "Consistency Is King" |
-| Consistency is the first test of any change. | `constitution/CONSTITUTION.md`: "Consistency is the first test of any change" |
-| Tests are the spec: | `constitution/CONSTITUTION.md`: "Tests Are the Spec" |
-| We write the tests first, and we watch them fail, | `constitution/CONSTITUTION.md`: "write or change the tests first, see them fail for the expected reason" |
-| Then change the code until they pass. | `constitution/CONSTITUTION.md`: "then change the code until they pass" |
-| Leave it better than you found it. | `constitution/CONSTITUTION.md`: "Leave It Better Than You Found It" |
-| This constitution supersedes other practices in every repository. | `constitution/CONSTITUTION.md`: "This constitution supersedes other practices in every DnDGen repository" |
-| Random generators for Dungeons and Dragons, | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
-| Dice and treasure, creatures, characters, dungeons, | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons" |
-| A library for your own code, and a website to try them all, | `profile/README.md`: "a C# library you can use in your own code", "you can try them all at" |
-| Over a hundred thousand tests to keep them true. | `profile/README.md`: "over 100,000 tests" |
+| This one covers what sits above them all, | `README.md`: "this one covers what sits above them all" |
+| While every repository answers its own call: | `README.md`: "Each repository's own README covers that repository" |
+| A front door, and a crest to wear, | `README.md`: "The organisation's page", "The DnDGen avatar" |
+| A song to sing, and the rules we swear, | `README.md`: "the DnDGen main theme", "The DnDGen constitution every repository is built by" |
+| The shared workflows that build and ship, | `README.md`: "the shared workflows", "How every DnDGen NuGet library builds and releases" |
+| Copied by every library, so none will slip. | `README.md`: "the files a library copies to use them" |
+| Three principles are written, and we swear them true: | `constitution/CONSTITUTION.md`: "There are about three core principles" |
+| Consistency is king, in everything we do. | `constitution/CONSTITUTION.md`: "Consistency Is King" |
+| Tests are the spec: we write them, and watch them fail, | `constitution/CONSTITUTION.md`: "Tests Are the Spec", "write or change the tests first, see them fail for the expected reason" |
+| Then change the code until they pass, and the spec will prevail. | `constitution/CONSTITUTION.md`: "then change the code until they pass" |
+| Leave it better than you found it, and keep it that way, | `constitution/CONSTITUTION.md`: "Leave It Better Than You Found It" |
+| It supersedes other practices, in every repository, come what may. | `constitution/CONSTITUTION.md`: "supersedes other practices in every DnDGen repository" |
+| Random generators for Dungeons and Dragons, by the score, | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
+| From dice and treasure to dungeons, and more, | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons" |
+| Try them on the website, or use them in your code, | `profile/README.md`: "you can try them all at", "a C# library you can use in your own code" |
+| With over a hundred thousand tests to bear the load. | `profile/README.md`: "over 100,000 tests" |
 | ROGANTE MARENDOR! | `theme-song/README.md`: "Rogante Marendor" |
 
 ## Suno Notes
@@ -178,6 +178,8 @@ Why the restructure:
 - **A choir turns foreign words into texture, and a solo voice doesn't.** In the first take, the choir singing Middle High German and the anagrams worked. A solo voice singing them came across as words nobody could follow. So the choir keeps the foreign words, as the roll call, and the solo voice sings English.
 - **The form is ours, not the genre's.** Boss themes such as *Liberi Fatali* and *One-Winged Angel* lean on an ostinato and a choir, and they are built to loop. A refrain between three verses, with the second darker and the third a return, borrows that, but neither song sings English verses, and nothing says a boss theme must be shaped this way.
 - **The roll call is the refrain.** It is word for word the same every time, in the Soundtrack Plan's order: the generators' leitmotifs, with a Middle High German word for each support library.
+- **Every word in a tag steers.** The refrain's tags say the choir "sings", not "shouts", so Suno stays on a singing chorus. Verse 2 is a solemn vow, not a lament, because a lament would sound like mourning the constitution; it keeps the contrast, with slow, hushed delivery.
+- **Short instrumental tags frame the verses.** A breakdown before verse 2 gives the hush room, and a build before verse 3 brings the energy back. They are marked brief, because Suno decides how long they last.
 
 Lessons from the first take, still true for the next one:
 
@@ -203,7 +205,7 @@ msedge --headless --hide-scrollbars --allow-file-access-from-files --window-size
 ## Leitmotifs
 
 Each generator has a secret name: an anagram of its repository name.
-The choir shouts them in the roll call, and each generator's own theme song should bring its name back.
+The choir sings them in the roll call, and each generator's own theme song should bring its name back.
 The support libraries (Stress, Infrastructure, and Web) have no leitmotif: their songs describe their READMEs as they are.
 The roll call gives each of them a Middle High German word instead (see the Lyrics).
 
