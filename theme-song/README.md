@@ -112,7 +112,7 @@ Enge Nocturne, Ongen Gunde, Spinnenweppe
 This one covers what sits above them all,
 While every repository answers its own call:
 Random generators for D&D edition three
-From dice and treasure to dungeons, rapidly.
+From dice and treasure up to dungeons, you can see.
 Try them on the website, or use them in your code,
 With over a hundred thousand tests to bear the load.
 
@@ -166,7 +166,7 @@ The generators' leitmotifs are in the [Leitmotifs](#leitmotifs) table. The Middl
 | Leave it better than you found it, clean up as you go. | `constitution/CONSTITUTION.md`: "Leave It Better Than You Found It" |
 | This trio guides us as the repos all evolve and grow. | `constitution/CONSTITUTION.md`: "Rule of three, at every level"<br>`constitution/CONSTITUTION.md`: "This constitution supersedes other practices in every DnDGen repository" |
 | Random generators for D&D edition three | `profile/README.md`: "Random generators for Dungeons & Dragons 3.X" |
-| From dice and treasure to dungeons, rapidly. | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons"<br>Not from the source files: "rapidly" is flavor (the DnDGen.Web About page says generating takes seconds, not hours) |
+| From dice and treasure up to dungeons, you can see. | `profile/README.md`: "dice, treasure, characters, creatures, encounters, and dungeons" |
 | Try them on the website, or use them in your code, | `profile/README.md`: "you can try them all at", "a C# library you can use in your own code" |
 | With over a hundred thousand tests to bear the load. | `profile/README.md`: "over 100,000 tests" |
 | ROGANTE MARENDOR! | `theme-song/README.md`: "Rogante Marendor" |
