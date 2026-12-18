@@ -1,11 +1,11 @@
 # Rogante Marendor -DnDGen Main Theme-
 
-[![Rogante Marendor album art](cover.png)](https://suno.com/s/bv8TJG5bYGeL21dp)
+[![Rogante Marendor album art](cover.png)](https://suno.com/s/Wef2NvCbfd7yMOXV)
 
 The DnDGen theme song: an orchestral boss battle theme in which a choir sings every repository's leitmotif, and a solo voice sings the verses in plain English.
 It is the overture for the whole organization, and its verses come from what this repository holds: its [README](../README.md), the [constitution](../constitution/CONSTITUTION.md), and the [organization README](../profile/README.md).
 
-**Listen on [Suno](https://suno.com/s/bv8TJG5bYGeL21dp).**
+**Listen on [Suno](https://suno.com/s/Wef2NvCbfd7yMOXV).**
 
 ## Updating
 
@@ -200,7 +200,7 @@ The generators' leitmotifs are in the [Leitmotifs](#leitmotifs) table. The Middl
 
 ## Suno Notes
 
-The first takes of this version (a cover of the first take, with the new Style and Lyrics) ran 4:47 and 4:43 for about 3,460 characters of lyrics, interludes included. The verses came out well. The refrains were rushed, as if Suno were fitting the syllables in as fast as it could, and *Rogante Marendor* lost the slow, arching melody it had in the first take. If the cover keeps fighting the new shape, generate fresh instead: a draft that Samples the first take's "Rogante Marendor" snippet, with Variety all the way down.
+The published take was chosen from several attempts at this version, and runs 5:18. It keeps the refrains slow all the way through, which no other take did: the others rushed them, and one padded the song with a great deal of instrumental. Its one flaw is at the end of verse 3: Suno runs out of lines, starts singing the refrain's words while the music is still verse 3, and is back in the refrain's structure by *Centaur Rege* and *Erchant Grace*. The take was kept because holding the slow refrain was the hard part, and it was an uphill fight: even the other take from the same generation rushed everything. The first take of the song, which the siblings' drafts Sample, stays published at https://suno.com/s/bv8TJG5bYGeL21dp. If this version is covered later, give verse 3 more to sing, or a shorter musical section, so it doesn't run dry.
 
 Why the restructure:
 
@@ -218,7 +218,7 @@ Lessons from the first take, still true for the next one:
 - **German can turn into growled or spoken vocals.** One take growled the German, and another spoke some of it. The roll call is short names, not sentences, to give it less to growl.
 - **Don't over-steer.** An attempt to split the voices (female calls, male answers), add a `[Call and Response]` tag, and replace the repeated openings with new calls made the German growl again and dropped the *Rogante Marendor* echo. The voices are assigned in each section's tag and in the Style, in plain words, and no further.
 - **Parentheses made the second voice in the first take, and Suno still dropped some of them.** The answers here are ordinary lines with an em dash, as in the siblings' songs, and the voices are named in every section tag.
-- **The Sample's snippet is the first take's.** The siblings' drafts Sample the first take's "Rogante Marendor" snippet, 3:00.0 to 3:17.1. When the reworked song replaces that take, its timing differs, so a new snippet has to be found before the next song is drafted.
+- **The Sample's snippet is the first take's.** The siblings' drafts Sample the first take's "Rogante Marendor" snippet, 3:00.0 to 3:17.1, and that take stays published (linked above) so the snippet stays available. The reworked song's timing differs, so if a future draft should Sample it, a new snippet has to be found first.
 - **Limits:** 1,000 characters for the style, 80 for the title, 5,000 for the lyrics.
 
 ## Album Art
@@ -278,5 +278,5 @@ Every repository gets a theme song, including any new one:
    `docs/theme-song/README.md`, with its sources, album art, and update procedure.
    [DnDGen.Stress](https://github.com/DnDGen/DnDGen.Stress/blob/main/docs/theme-song/README.md) is the first example.
 3. **Start from the main theme.** Every draft before the song first merges (v0.1, v0.2, and so on) is a fresh
-   generation that Samples the main theme's "Rogante Marendor" snippet, 3:00.0 to 3:17.1 of the first take,
+   generation that Samples the main theme's "Rogante Marendor" snippet, 3:00.0 to 3:17.1 of [the first take](https://suno.com/s/bv8TJG5bYGeL21dp),
    and each update after that Covers the repository's current song instead.

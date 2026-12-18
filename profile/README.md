@@ -1,6 +1,6 @@
 # DnDGen
 
-[![Theme Song](https://img.shields.io/badge/theme_song-Suno-ff69b4)](https://suno.com/s/bv8TJG5bYGeL21dp)
+[![Theme Song](https://img.shields.io/badge/theme_song-Suno-ff69b4)](https://suno.com/s/Wef2NvCbfd7yMOXV)
 
 Random generators for Dungeons & Dragons 3.X: dice, treasure, characters, creatures, encounters, and dungeons, built one area at a time.
 Each generator is a C# library you can use in your own code, and you can try them all at [dndgen.com](http://dndgen.com/).
@@ -31,7 +31,7 @@ So DnDGen tests heavily: over 100,000 tests, plus stress tests that run each gen
 
 | | Track | Leitmotif | |
 |---|---|---|---|
-| <a href="https://github.com/DnDGen/.github/blob/main/theme-song/README.md"><img src="https://github.com/DnDGen/.github/raw/main/theme-song/cover.png" alt="Rogante Marendor album art" width="80"></a> | **Rogante Marendor** -DnDGen Main Theme- | *Rogante Marendor* | [Listen](https://suno.com/s/bv8TJG5bYGeL21dp) · [Lyrics and notes](https://github.com/DnDGen/.github/blob/main/theme-song/README.md) |
+| <a href="https://github.com/DnDGen/.github/blob/main/theme-song/README.md"><img src="https://github.com/DnDGen/.github/raw/main/theme-song/cover.png" alt="Rogante Marendor album art" width="80"></a> | **Rogante Marendor** -DnDGen Main Theme- | *Rogante Marendor* | [Listen](https://suno.com/s/Wef2NvCbfd7yMOXV) · [Lyrics and notes](https://github.com/DnDGen/.github/blob/main/theme-song/README.md) |
 | <a href="https://github.com/DnDGen/DnDGen.Stress/blob/main/docs/theme-song/README.md"><img src="https://github.com/DnDGen/DnDGen.Stress/raw/main/docs/theme-song/cover.png" alt="Over and Over album art" width="80"></a> | **Over and Over** -DnDGen.Stress Theme- | | [Listen](https://suno.com/s/TLKVK477Efrel4u8) · [Lyrics and notes](https://github.com/DnDGen/DnDGen.Stress/blob/main/docs/theme-song/README.md) |
 | <a href="https://github.com/DnDGen/DnDGen.RollGen/blob/main/docs/theme-song/README.md"><img src="https://github.com/DnDGen/DnDGen.RollGen/raw/main/docs/theme-song/cover.png" alt="Grollen album art" width="80"></a> | **Grollen** -DnDGen.RollGen Theme- | *Grollen* | [Listen](https://suno.com/s/RvnVPcPR4ZTGIEt7) · [Lyrics and notes](https://github.com/DnDGen/DnDGen.RollGen/blob/main/docs/theme-song/README.md) |
 | <a href="https://github.com/DnDGen/DnDGen.Infrastructure/blob/main/docs/theme-song/README.md"><img src="https://github.com/DnDGen/DnDGen.Infrastructure/raw/main/docs/theme-song/cover.png" alt="Credo of the Tables album art" width="80"></a> | **Credo of the Tables** -DnDGen.Infrastructure Theme- | | [Listen](https://suno.com/s/xemh9NeqXMYfCxrq) · [Lyrics and notes](https://github.com/DnDGen/DnDGen.Infrastructure/blob/main/docs/theme-song/README.md) |
